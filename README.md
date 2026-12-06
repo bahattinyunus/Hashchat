@@ -275,3 +275,7 @@ Bu proje, açık kaynak felsefesinin, bilginin özgürlüğünün ve kolektif ze
   <br>
   <i>"Karanlıkta çalışırız, ışığa hizmet ederiz." - Assassin's Creed / Cypherpunks</i>
 </div>
+
+<p align="center">
+  <sub>Design by <strong>Arat Dynamics</strong></sub>
+</p>
